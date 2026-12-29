@@ -77,6 +77,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Clipform',
             'Clueso',
             'Clyp',
+            'Codebender',
             'CodeHS',
             'Codepoints',
             'CodeSandbox',

@@ -57,6 +57,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Clipform](providers/Clipform.md)
 - [Clueso](providers/Clueso.md)
 - [Clyp](providers/Clyp.md)
+- [Codebender](providers/Codebender.md)
 - [CodeHS](providers/CodeHS.md)
 - [Codepoints](providers/Codepoints.md)
 - [CodeSandbox](providers/CodeSandbox.md)
