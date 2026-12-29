@@ -205,6 +205,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Miro',
             'MixCloud',
             'Mixpanel',
+            'Moob',
             'MusicboxManiacs',
             'MySQLVisualExplain',
             'Nanoo',
