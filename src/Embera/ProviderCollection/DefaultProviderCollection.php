@@ -251,6 +251,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'RedlofMedien',
             'ReleaseWire',
             'Render',
+            'Rendermate',
             'RoosterTeeth',
             'Rumble',
             'RunKit',
