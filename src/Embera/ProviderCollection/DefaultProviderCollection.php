@@ -275,6 +275,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Slideshare',
             'Smol',
             'Smugmug',
+            'SocialCast',
             'SocialExplorer',
             'SongLink',
             'SoundCloud',

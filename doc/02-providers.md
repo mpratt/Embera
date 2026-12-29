@@ -255,6 +255,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Slideshare](providers/Slideshare.md)
 - [Smol](providers/Smol.md)
 - [Smugmug](providers/Smugmug.md)
+- [SocialCast](providers/SocialCast.md)
 - [SocialExplorer](providers/SocialExplorer.md)
 - [SongLink](providers/SongLink.md)
 - [SoundCloud](providers/SoundCloud.md)
