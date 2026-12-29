@@ -73,7 +73,7 @@ class OembedClient
     protected function lookup(ProviderInterface $provider)
     {
         $url = $this->constructUrl($provider->getEndpoint(), $provider->getParams());
-        $response = $this->http->fetch($url);
+        $response = $this->http->fetch($url, $this->getRequestParams($provider));
         $json = json_decode($response, true);
 
         if ($json) {
@@ -88,6 +88,22 @@ class OembedClient
         }
 
         return [];
+    }
+
+    /**
+     * Returns the parameters for the http request. The user agent of the
+     * provider is only used when there is none in the configuration.
+     *
+     * @param ProviderInterface $provider
+     * @return array
+     */
+    protected function getRequestParams(ProviderInterface $provider)
+    {
+        if (!empty($this->config['user_agent']) || !method_exists($provider, 'getUserAgent')) {
+            return [];
+        }
+
+        return array_filter([ 'user_agent' => $provider->getUserAgent() ]);
     }
 
     /**

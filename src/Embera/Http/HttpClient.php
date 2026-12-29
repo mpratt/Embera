@@ -53,11 +53,13 @@ class HttpClient implements HttpClientInterface
             throw new InvalidArgumentException(sprintf('Invalid url %s', $url));
         }
 
+        $userAgent = !empty($params['user_agent']) ? $params['user_agent'] : $this->config['user_agent'];
+
         if (function_exists('curl_init') && $this->config['use_curl']) {
-            return $this->fetchWithCurl($url, $this->config['curl_params']);
+            return $this->fetchWithCurl($url, $this->config['curl_params'] + [ CURLOPT_USERAGENT => $userAgent ]);
         }
 
-        return $this->fetchWithFileGetContents($url, $this->config['file_get_contents_params']);
+        return $this->fetchWithFileGetContents($url, $this->config['file_get_contents_params'] + [ 'user_agent' => $userAgent ]);
     }
 
     /**

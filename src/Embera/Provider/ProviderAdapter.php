@@ -42,6 +42,9 @@ abstract class ProviderAdapter
     /** @var bool Wether the provider supports responsive embeds */
     protected $responsiveSupport = false;
 
+    /** @var string User agent for the oembed request, for providers that block the default one */
+    protected $userAgent = '';
+
     /** inline {@inheritdoc} */
     public function __construct($url, array $config = [])
     {
@@ -101,6 +104,16 @@ abstract class ProviderAdapter
     public function hasResponsiveSupport()
     {
         return (bool) $this->responsiveSupport;
+    }
+
+    /**
+     * Returns the user agent that the provider needs for the oembed request
+     *
+     * @return string Empty when the default one should be used
+     */
+    public function getUserAgent()
+    {
+        return (string) $this->userAgent;
     }
 
     /** inline {@inheritdoc} */

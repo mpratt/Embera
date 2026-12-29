@@ -14,6 +14,7 @@ namespace Embera\Http;
 use PHPUnit\Framework\TestCase;
 
 use Embera\Embera;
+use Embera\Provider\ProviderInterface;
 use Embera\Provider\Youtube;
 use ReflectionClass;
 
@@ -88,5 +89,42 @@ class OembedClientTest extends TestCase
         ]));
 
         $this->assertEquals([], $result);
+    }
+
+    protected function getRequestParams(ProviderInterface $provider, array $config = []): array
+    {
+        $http = new class implements HttpClientInterface {
+            /** @var array */
+            public $params = [];
+            public function setConfig(array $config = []) {}
+            public function fetch($url, array $params = [])
+            {
+                $this->params = $params;
+                return '{"type": "link"}';
+            }
+        };
+
+        $config['fake_responses'] = Embera::DISABLE_FAKE_RESPONSES;
+        (new OembedClient($config, $http))->getResponseFrom($provider);
+
+        return $http->params;
+    }
+
+    protected function getProviderWithUserAgent(): ProviderInterface
+    {
+        return new class('https://www.youtube.com/watch?v=YbJOTdZBX1g') extends Youtube {
+            protected $userAgent = 'Embera';
+        };
+    }
+
+    public function testProvidersCanDefineTheirUserAgent(): void
+    {
+        $this->assertEquals(['user_agent' => 'Embera'], $this->getRequestParams($this->getProviderWithUserAgent()));
+        $this->assertEquals([], $this->getRequestParams(new Youtube('https://www.youtube.com/watch?v=YbJOTdZBX1g')));
+    }
+
+    public function testConfiguredUserAgentHasPriorityOverTheProvider(): void
+    {
+        $this->assertEquals([], $this->getRequestParams($this->getProviderWithUserAgent(), ['user_agent' => 'Mine']));
     }
 }
