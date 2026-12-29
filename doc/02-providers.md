@@ -194,6 +194,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Nebula](providers/Nebula.md)
 - [NeedleCloud](providers/NeedleCloud.md)
 - [NeetoRecord](providers/NeetoRecord.md)
+- [Netforge](providers/Netforge.md)
 - [Nfb](providers/Nfb.md)
 - [NorthwestFalls](providers/NorthwestFalls.md)
 - [Odysee](providers/Odysee.md)

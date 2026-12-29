@@ -214,6 +214,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Nebula',
             'NeedleCloud',
             'NeetoRecord',
+            'Netforge',
             'Nfb',
             'NorthwestFalls',
             'Odysee',
