@@ -30,6 +30,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Afreecatv',
             'Altru',
             'Altium',
+            'AmCharts',
             'Amtraker',
             'Apester',
             'AppForceStudio',

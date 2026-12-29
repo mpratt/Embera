@@ -63,7 +63,7 @@ All classes live in the `Embera\Provider` namespace.
 
 | Provider | Removed on | Reason |
 |----------|------------|--------|
-| AmCharts | 2023-11-09 | API no longer works or requires authentication |
+| AmCharts | 2023-11-09 | API no longer works or requires authentication. Added back on 2026-12-28 with a new endpoint |
 | Avocode | 2023-11-08 | Service was sunset on 2023-10-01 |
 | Backtracks | 2023-11-08 | Service no longer exists |
 | Byzart | 2023-11-09 | No longer provides an oembed endpoint |

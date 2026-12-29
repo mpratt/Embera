@@ -10,6 +10,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Afreecatv](providers/Afreecatv.md)
 - [Altru](providers/Altru.md)
 - [Altium](providers/Altium.md)
+- [AmCharts](providers/AmCharts.md)
 - [Amtraker](providers/Amtraker.md)
 - [Apester](providers/Apester.md)
 - [AppForceStudio](providers/AppForceStudio.md)
