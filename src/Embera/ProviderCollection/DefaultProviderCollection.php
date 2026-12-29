@@ -72,6 +72,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Celero',
             'ChartBlocks',
             'Chartix',
+            'CircleZeroEight',
             'CircuitLab',
             'Clipform',
             'Clueso',

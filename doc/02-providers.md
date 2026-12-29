@@ -52,6 +52,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Celero](providers/Celero.md)
 - [ChartBlocks](providers/ChartBlocks.md)
 - [Chartix](providers/Chartix.md)
+- [CircleZeroEight](providers/CircleZeroEight.md)
 - [CircuitLab](providers/CircuitLab.md)
 - [Clipform](providers/Clipform.md)
 - [Clueso](providers/Clueso.md)
