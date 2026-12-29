@@ -60,16 +60,14 @@ foreach ($yaml['endpoints'] as $d) {
     }
 }
 
-$output = shell_exec('php '. __DIR__ . '/create-provider.php --provider "' . $providerName . '" --host "' . $host . '" --endpoint "' . $endpoint . '"');
+$output = shell_exec(implode(' ', [
+    'php',
+    escapeshellarg(__DIR__ . '/create-provider.php'),
+    '--provider',
+    escapeshellarg($providerName),
+    '--host',
+    escapeshellarg((string) $host),
+    '--endpoint',
+    escapeshellarg((string) $endpoint),
+]));
 echo $output;
-
-
-
-
-
-
-
-
-
-
-
