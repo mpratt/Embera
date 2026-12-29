@@ -272,6 +272,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Synthesia',
             'TechPostCast',
             'Ted',
+            'Tella',
             'Tegula',
             'TheNewYorkTimes',
             'ThePrototype',
