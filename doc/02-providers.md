@@ -253,6 +253,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [SlateApp](providers/SlateApp.md)
 - [Slidesfly](providers/Slidesfly.md)
 - [Slideshare](providers/Slideshare.md)
+- [Smol](providers/Smol.md)
 - [Smugmug](providers/Smugmug.md)
 - [SocialExplorer](providers/SocialExplorer.md)
 - [SongLink](providers/SongLink.md)

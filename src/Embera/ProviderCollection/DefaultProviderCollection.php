@@ -273,6 +273,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'SlateApp',
             'Slidesfly',
             'Slideshare',
+            'Smol',
             'Smugmug',
             'SocialExplorer',
             'SongLink',
