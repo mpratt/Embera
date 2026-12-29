@@ -81,6 +81,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Docswell](providers/Docswell.md)
 - [DocumentCloud](providers/DocumentCloud.md)
 - [DreamBroker](providers/DreamBroker.md)
+- [Ecency](providers/Ecency.md)
 - [EchoesHQ](providers/EchoesHQ.md)
 - [ElevenLabs](providers/ElevenLabs.md)
 - [ElevenPlus](providers/ElevenPlus.md)

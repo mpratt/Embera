@@ -101,6 +101,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Docswell',
             'DocumentCloud',
             'DreamBroker',
+            'Ecency',
             'EchoesHQ',
             'ElevenLabs',
             'ElevenPlus',
