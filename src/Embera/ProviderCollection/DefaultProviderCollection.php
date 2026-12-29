@@ -192,6 +192,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'LottieFiles',
             'Ludus',
             'Lumiere',
+            'Mado',
             'MarbellaWire',
             'Marimo',
             'Matterport',

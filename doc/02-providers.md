@@ -172,6 +172,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [LottieFiles](providers/LottieFiles.md)
 - [Ludus](providers/Ludus.md)
 - [Lumiere](providers/Lumiere.md)
+- [Mado](providers/Mado.md)
 - [MarbellaWire](providers/MarbellaWire.md)
 - [Marimo](providers/Marimo.md)
 - [Matterport](providers/Matterport.md)
