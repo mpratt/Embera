@@ -18,6 +18,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [ApplePodcasts](providers/ApplePodcasts.md)
 - [Artnap](providers/Artnap.md)
 - [Assemblrworld](providers/Assemblrworld.md)
+- [AssistLoop](providers/AssistLoop.md)
 - [AtlantisDataSolutions](providers/AtlantisDataSolutions.md)
 - [Audioboom](providers/Audioboom.md)
 - [Audiocom](providers/Audiocom.md)

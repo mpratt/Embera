@@ -38,6 +38,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'ApplePodcasts',
             'Artnap',
             'Assemblrworld',
+            'AssistLoop',
             'AtlantisDataSolutions',
             'Audioboom',
             'Audiocom',
