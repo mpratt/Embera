@@ -109,6 +109,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Ethfiddle',
             'EventLive',
             'Everviz',
+            'Everwall',
             'EveryPage',
             'Facebook',
             'FaithLifeTV',

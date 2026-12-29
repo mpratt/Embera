@@ -89,6 +89,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Ethfiddle](providers/Ethfiddle.md)
 - [EventLive](providers/EventLive.md)
 - [Everviz](providers/Everviz.md)
+- [Everwall](providers/Everwall.md)
 - [EveryPage](providers/EveryPage.md)
 - [Facebook](providers/Facebook.md)
 - [FaithLifeTV](providers/FaithLifeTV.md)
