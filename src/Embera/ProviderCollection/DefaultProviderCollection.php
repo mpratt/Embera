@@ -207,7 +207,6 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Parta',
             'Pastery',
             'PicJury',
-            'Pikasso',
             'Pinpoll',
             'Pinterest',
             'Pitchhub',

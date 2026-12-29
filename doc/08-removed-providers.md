@@ -20,6 +20,7 @@ All classes live in the `Embera\Provider` namespace.
 | Knacki | 2026-12-29 | Host is unreachable |
 | Livestream | 2026-12-29 | oembed endpoint no longer exists, it redirects to vimeo.com |
 | Namchey | 2026-12-29 | oembed endpoint returns 404 |
+| Pikasso | 2026-12-29 | Host is unreachable |
 
 ## 2.0.43
 
