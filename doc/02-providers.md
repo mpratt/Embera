@@ -199,6 +199,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [NorthwestFalls](providers/NorthwestFalls.md)
 - [NoticiasCapitalTorreon](providers/NoticiasCapitalTorreon.md)
 - [Odysee](providers/Odysee.md)
+- [OffsetMap](providers/OffsetMap.md)
 - [OmnyStudio](providers/OmnyStudio.md)
 - [OraTV](providers/OraTV.md)
 - [Orbitvu](providers/Orbitvu.md)

@@ -219,6 +219,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'NorthwestFalls',
             'NoticiasCapitalTorreon',
             'Odysee',
+            'OffsetMap',
             'OmnyStudio',
             'OraTV',
             'Orbitvu',
