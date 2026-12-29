@@ -242,6 +242,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Polldaddy',
             'Portfolium',
             'Prezi',
+            'Pulsify',
             'Puzzel',
             'QTpi',
             'Rcvis',

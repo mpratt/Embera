@@ -222,6 +222,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Polldaddy](providers/Polldaddy.md)
 - [Portfolium](providers/Portfolium.md)
 - [Prezi](providers/Prezi.md)
+- [Pulsify](providers/Pulsify.md)
 - [Puzzel](providers/Puzzel.md)
 - [QTpi](providers/QTpi.md)
 - [Rcvis](providers/Rcvis.md)
