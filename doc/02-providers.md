@@ -261,7 +261,6 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Toornament](providers/Toornament.md)
 - [TonicAudio](providers/TonicAudio.md)
 - [Trackspace](providers/Trackspace.md)
-- [TrinityAudio](providers/TrinityAudio.md)
 - [Tumblr](providers/Tumblr.md)
 - [Tuvelia](providers/Tuvelia.md)
 - [Tuxx](providers/Tuxx.md)

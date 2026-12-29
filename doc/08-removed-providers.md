@@ -21,6 +21,7 @@ All classes live in the `Embera\Provider` namespace.
 | Livestream | 2026-12-29 | oembed endpoint no longer exists, it redirects to vimeo.com |
 | Namchey | 2026-12-29 | oembed endpoint returns 404 |
 | Pikasso | 2026-12-29 | Host is unreachable |
+| TrinityAudio | 2026-12-29 | oembed endpoint was shut down, returns 404 |
 
 ## 2.0.43
 

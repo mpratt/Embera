@@ -281,7 +281,6 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Toornament',
             'TonicAudio',
             'Trackspace',
-            'TrinityAudio',
             'Tumblr',
             'Tuvelia',
             'Tuxx',
