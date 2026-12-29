@@ -44,7 +44,6 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'AudioSFX',
             'BeautifulAI',
             'Behance',
-            'BeamsFm',
             'Bitchute',
             'BlackfireIO',
             'BlueskySocial',

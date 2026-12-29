@@ -11,6 +11,12 @@ not be able to find the class.
 
 All classes live in the `Embera\Provider` namespace.
 
+## 2.0.47
+
+| Provider | Removed on | Reason |
+|----------|------------|--------|
+| BeamsFm | 2026-12-29 | Host is unreachable |
+
 ## 2.0.43
 
 | Provider | Removed on | Reason |
