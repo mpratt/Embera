@@ -143,6 +143,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Infogram](providers/Infogram.md)
 - [Injurymap](providers/Injurymap.md)
 - [InsightTimer](providers/InsightTimer.md)
+- [InstaBids](providers/InstaBids.md)
 - [Instagram](providers/Instagram.md)
 - [InsticatorContentEngagementUnit](providers/InsticatorContentEngagementUnit.md)
 - [Issuu](providers/Issuu.md)

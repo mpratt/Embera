@@ -163,6 +163,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Infogram',
             'Injurymap',
             'InsightTimer',
+            'InstaBids',
             'Instagram',
             'InsticatorContentEngagementUnit',
             'Issuu',
