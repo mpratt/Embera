@@ -277,6 +277,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Smugmug',
             'SocialCast',
             'SocialExplorer',
+            'Songcards',
             'SongLink',
             'SoundCloud',
             'SpeakerDeck',

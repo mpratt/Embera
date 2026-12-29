@@ -257,6 +257,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Smugmug](providers/Smugmug.md)
 - [SocialCast](providers/SocialCast.md)
 - [SocialExplorer](providers/SocialExplorer.md)
+- [Songcards](providers/Songcards.md)
 - [SongLink](providers/SongLink.md)
 - [SoundCloud](providers/SoundCloud.md)
 - [SpeakerDeck](providers/SpeakerDeck.md)
