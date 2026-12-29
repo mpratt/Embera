@@ -256,6 +256,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Tegula](providers/Tegula.md)
 - [TheNewYorkTimes](providers/TheNewYorkTimes.md)
 - [ThePrototype](providers/ThePrototype.md)
+- [Threads](providers/Threads.md)
 - [ThreeQ](providers/ThreeQ.md)
 - [ThreeSpeak](providers/ThreeSpeak.md)
 - [Tickcounter](providers/Tickcounter.md)

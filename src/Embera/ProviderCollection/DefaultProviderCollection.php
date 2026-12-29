@@ -276,6 +276,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Tegula',
             'TheNewYorkTimes',
             'ThePrototype',
+            'Threads',
             'ThreeQ',
             'ThreeSpeak',
             'Tickcounter',
