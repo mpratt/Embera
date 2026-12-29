@@ -102,6 +102,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'DreamBroker',
             'EchoesHQ',
             'ElevenLabs',
+            'ElevenPlus',
             'Embases',
             'Embedery',
             'Ethfiddle',
