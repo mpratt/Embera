@@ -105,6 +105,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'ElevenPlus',
             'Embases',
             'Embedery',
+            'EShendetesia',
             'Ethfiddle',
             'EventLive',
             'Everviz',

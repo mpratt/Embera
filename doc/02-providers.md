@@ -85,6 +85,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [ElevenPlus](providers/ElevenPlus.md)
 - [Embases](providers/Embases.md)
 - [Embedery](providers/Embedery.md)
+- [EShendetesia](providers/EShendetesia.md)
 - [Ethfiddle](providers/Ethfiddle.md)
 - [EventLive](providers/EventLive.md)
 - [Everviz](providers/Everviz.md)
