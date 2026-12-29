@@ -206,6 +206,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Origits](providers/Origits.md)
 - [OriznWidgets](providers/OriznWidgets.md)
 - [Outplayed](providers/Outplayed.md)
+- [Outset](providers/Outset.md)
 - [OverflowIO](providers/OverflowIO.md)
 - [Pandavideo](providers/Pandavideo.md)
 - [Parler](providers/Parler.md)

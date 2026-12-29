@@ -226,6 +226,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Origits',
             'OriznWidgets',
             'Outplayed',
+            'Outset',
             'OverflowIO',
             'Pandavideo',
             'Parler',
