@@ -122,6 +122,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Gong](providers/Gong.md)
 - [Gmetri](providers/Gmetri.md)
 - [GoodForJob](providers/GoodForJob.md)
+- [Grafly](providers/Grafly.md)
 - [Grain](providers/Grain.md)
 - [Gumlet](providers/Gumlet.md)
 - [GW2Fashions](providers/GW2Fashions.md)

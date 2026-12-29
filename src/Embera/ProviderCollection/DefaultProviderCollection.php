@@ -142,6 +142,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Gong',
             'Gmetri',
             'GoodForJob',
+            'Grafly',
             'Grain',
             'Gumlet',
             'GW2Fashions',
