@@ -35,7 +35,7 @@ class SlimProviderCollection extends ProviderCollectionAdapter
             'Instagram',
             'Imgur',
             'Kickstarter',
-            'Livestream','Reddit',
+            'Reddit',
             'Scribd',
             'Sketchfab',
             'Slideshare',

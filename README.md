@@ -10,7 +10,7 @@
 
 Embera is an Oembed consumer library written in PHP.
 It takes urls from a text and queries the matching service for information about the media and embeds the resulting html.
-It supports **+150** sites, such as Youtube, Twitter, Livestream, Dailymotion, Instagram, Vimeo and [many many more](doc/02-providers.md).
+It supports **+150** sites, such as Youtube, Twitter, Dailymotion, Instagram, Vimeo and [many many more](doc/02-providers.md).
 
 ## Installation
 

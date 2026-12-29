@@ -18,6 +18,7 @@ All classes live in the `Embera\Provider` namespace.
 | BeamsFm | 2026-12-29 | Host is unreachable |
 | KakaoTV | 2026-12-29 | Service has ended |
 | Knacki | 2026-12-29 | Host is unreachable |
+| Livestream | 2026-12-29 | oembed endpoint no longer exists, it redirects to vimeo.com |
 
 ## 2.0.43
 

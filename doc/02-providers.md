@@ -146,7 +146,6 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Libsyn](providers/Libsyn.md)
 - [Lineplace](providers/Lineplace.md)
 - [LiveCodes](providers/LiveCodes.md)
-- [Livestream](providers/Livestream.md)
 - [Livid](providers/Livid.md)
 - [LocalVoicesNetwork](providers/LocalVoicesNetwork.md)
 - [LongPlay](providers/LongPlay.md)

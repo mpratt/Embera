@@ -166,7 +166,6 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Libsyn',
             'Lineplace',
             'LiveCodes',
-            'Livestream',
             'Livid',
             'LocalVoicesNetwork',
             'LongPlay',
