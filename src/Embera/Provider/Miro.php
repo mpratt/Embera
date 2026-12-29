@@ -41,7 +41,18 @@ class Miro extends ProviderAdapter implements ProviderInterface
     /** inline {@inheritdoc} */
     public function validateUrl(Url $url)
     {
-        return (bool) (preg_match('~miro\.com/app/board/([^/]+)~i', (string) $url));
+        return (bool) (preg_match('~miro\.com/(app/board|video-player)/([^/]+)~i', (string) $url));
+    }
+
+    /** inline {@inheritdoc} */
+    public function getEndpoint()
+    {
+        // Recordings have their own endpoint
+        if (preg_match('~miro\.com/video-player/~i', (string) $this->url)) {
+            return 'https://miro.com/video-player/oembed';
+        }
+
+        return (string) $this->endpoint;
     }
 
     /** inline {@inheritdoc} */
