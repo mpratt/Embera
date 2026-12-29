@@ -166,7 +166,6 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Mixpanel](providers/Mixpanel.md)
 - [MusicboxManiacs](providers/MusicboxManiacs.md)
 - [MySQLVisualExplain](providers/MySQLVisualExplain.md)
-- [Namchey](providers/Namchey.md)
 - [Nanoo](providers/Nanoo.md)
 - [NaturalAtlas](providers/NaturalAtlas.md)
 - [NDLA](providers/NDLA.md)

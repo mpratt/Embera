@@ -186,7 +186,6 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Mixpanel',
             'MusicboxManiacs',
             'MySQLVisualExplain',
-            'Namchey',
             'Nanoo',
             'NaturalAtlas',
             'NDLA',
