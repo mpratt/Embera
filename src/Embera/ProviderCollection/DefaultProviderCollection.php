@@ -28,6 +28,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Adilo',
             'Adways',
             'Afreecatv',
+            'AIStockRadars',
             'Altru',
             'Altium',
             'AmCharts',
