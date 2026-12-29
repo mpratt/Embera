@@ -79,6 +79,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Digiteka](providers/Digiteka.md)
 - [DocDroid](providers/DocDroid.md)
 - [Docswell](providers/Docswell.md)
+- [DocumentCloud](providers/DocumentCloud.md)
 - [DreamBroker](providers/DreamBroker.md)
 - [EchoesHQ](providers/EchoesHQ.md)
 - [ElevenLabs](providers/ElevenLabs.md)

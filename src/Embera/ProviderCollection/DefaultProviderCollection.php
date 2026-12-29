@@ -99,6 +99,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Digiteka',
             'DocDroid',
             'Docswell',
+            'DocumentCloud',
             'DreamBroker',
             'EchoesHQ',
             'ElevenLabs',
