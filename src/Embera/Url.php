@@ -61,7 +61,22 @@ class Url
             $url[] = '#' . $this->parts['fragment'];
         }
 
-        return implode('', $url);
+        return $this->encodeUnsafeChars(implode('', $url));
+    }
+
+    /**
+     * Percent-encodes characters that are not allowed in a url and
+     * that could break out of an html attribute. Providers use the url to
+     * build the html of the fake responses.
+     *
+     * @param string $url
+     * @return string
+     */
+    protected function encodeUnsafeChars($url)
+    {
+        return preg_replace_callback('~[\x00-\x20"\'<>`\x7f]~', static function ($m) {
+            return rawurlencode($m['0']);
+        }, $url);
     }
 
     /**

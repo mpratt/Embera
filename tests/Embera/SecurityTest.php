@@ -12,12 +12,13 @@
 
 namespace Embera;
 
+use Embera\Http\HttpClientInterface;
 use Embera\ProviderCollection\DefaultProviderCollection;
 use PHPUnit\Framework\TestCase;
 
 /**
  * Regression tests: the host of an oembed request must always belong to the
- * provider.
+ * provider and a url must never break out of the generated html.
  */
 final class SecurityTest extends TestCase
 {
@@ -64,5 +65,23 @@ final class SecurityTest extends TestCase
         $collection = new DefaultProviderCollection();
         $this->assertEmpty($collection->findProviders(['https://staff.tumblr.com.attacker.test/tumblr.com/post/123/title']));
         $this->assertCount(1, $collection->findProviders(['https://staff.tumblr.com/post/123/title']));
+    }
+
+    public function testUrlsCannotInjectAttributesOnFakeResponses()
+    {
+        $http = new class implements HttpClientInterface {
+            public function setConfig(array $config = []) {}
+            public function fetch($url, array $params = [])
+            {
+                return 'not json';
+            }
+        };
+
+        $embera = new Embera([], null, $http);
+        $html = $embera->autoEmbed('https://www.youtube.com/shorts/a"onload=alert`1`//x');
+
+        $this->assertStringContainsString('<iframe', $html);
+        $this->assertStringNotContainsString('"onload', $html);
+        $this->assertStringContainsString('%22onload', $html);
     }
 }
