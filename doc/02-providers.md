@@ -330,6 +330,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Web3IsGoingJustGreat](providers/Web3IsGoingJustGreat.md)
 - [Wewtalk](providers/Wewtalk.md)
 - [Whyp](providers/Whyp.md)
+- [Wikitolica](providers/Wikitolica.md)
 - [WolframCloud](providers/WolframCloud.md)
 - [Whimsical](providers/Whimsical.md)
 - [Wistia](providers/Wistia.md)

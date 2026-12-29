@@ -350,6 +350,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Web3IsGoingJustGreat',
             'Wewtalk',
             'Whyp',
+            'Wikitolica',
             'WolframCloud',
             'Whimsical',
             'Wistia',
