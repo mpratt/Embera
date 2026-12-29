@@ -75,8 +75,8 @@ class HttpClient implements HttpClientInterface
             CURLOPT_USERAGENT => $this->config['user_agent'],
             CURLOPT_ENCODING => '',
             CURLOPT_FOLLOWLOCATION => true,
-            CURLOPT_SSL_VERIFYHOST => 0,
-            CURLOPT_SSL_VERIFYPEER => 0,
+            CURLOPT_SSL_VERIFYHOST => 2,
+            CURLOPT_SSL_VERIFYPEER => true,
             CURLINFO_HEADER_OUT => true,
         );
 
