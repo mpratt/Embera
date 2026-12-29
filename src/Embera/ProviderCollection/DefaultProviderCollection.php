@@ -195,6 +195,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Mado',
             'MarbellaWire',
             'Marimo',
+            'Matche',
             'Matterport',
             'MediaLab',
             'Mediastream',

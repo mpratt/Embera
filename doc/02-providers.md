@@ -175,6 +175,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Mado](providers/Mado.md)
 - [MarbellaWire](providers/MarbellaWire.md)
 - [Marimo](providers/Marimo.md)
+- [Matche](providers/Matche.md)
 - [Matterport](providers/Matterport.md)
 - [MediaLab](providers/MediaLab.md)
 - [Mediastream](providers/Mediastream.md)
