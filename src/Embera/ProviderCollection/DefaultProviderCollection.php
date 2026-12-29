@@ -48,6 +48,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'BeautifulAI',
             'Behance',
             'Bitchute',
+            'Blablagues',
             'BlackfireIO',
             'BlueskySocial',
             'BondByIsin',

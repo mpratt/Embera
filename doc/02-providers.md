@@ -28,6 +28,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [BeautifulAI](providers/BeautifulAI.md)
 - [Behance](providers/Behance.md)
 - [Bitchute](providers/Bitchute.md)
+- [Blablagues](providers/Blablagues.md)
 - [BlackfireIO](providers/BlackfireIO.md)
 - [BlueskySocial](providers/BlueskySocial.md)
 - [BondByIsin](providers/BondByIsin.md)
