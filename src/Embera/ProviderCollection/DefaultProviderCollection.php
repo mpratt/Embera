@@ -181,6 +181,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Laude',
             'LeagueMakerApp',
             'LearningApps',
+            'Lepoly',
             'Libsyn',
             'Lineplace',
             'LiveCodes',

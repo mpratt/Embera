@@ -161,6 +161,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Laude](providers/Laude.md)
 - [LeagueMakerApp](providers/LeagueMakerApp.md)
 - [LearningApps](providers/LearningApps.md)
+- [Lepoly](providers/Lepoly.md)
 - [Libsyn](providers/Libsyn.md)
 - [Lineplace](providers/Lineplace.md)
 - [LiveCodes](providers/LiveCodes.md)
