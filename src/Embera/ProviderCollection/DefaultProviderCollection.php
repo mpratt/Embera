@@ -113,6 +113,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'EveryPage',
             'Facebook',
             'FaithLifeTV',
+            'Faxo',
             'Figma',
             'Fitapp',
             'FITE',

@@ -93,6 +93,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [EveryPage](providers/EveryPage.md)
 - [Facebook](providers/Facebook.md)
 - [FaithLifeTV](providers/FaithLifeTV.md)
+- [Faxo](providers/Faxo.md)
 - [Figma](providers/Figma.md)
 - [Fitapp](providers/Fitapp.md)
 - [FITE](providers/FITE.md)
