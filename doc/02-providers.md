@@ -311,6 +311,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Vectree](providers/Vectree.md)
 - [Verse](providers/Verse.md)
 - [VerseDB](providers/VerseDB.md)
+- [Vertov](providers/Vertov.md)
 - [Videobot](providers/Videobot.md)
 - [VidLink](providers/VidLink.md)
 - [VidMount](providers/VidMount.md)

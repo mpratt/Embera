@@ -331,6 +331,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Vectree',
             'Verse',
             'VerseDB',
+            'Vertov',
             'Videobot',
             'VidLink',
             'VidMount',
