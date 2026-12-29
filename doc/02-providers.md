@@ -98,6 +98,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Fitapp](providers/Fitapp.md)
 - [FITE](providers/FITE.md)
 - [Flickr](providers/Flickr.md)
+- [FlipbookMaker](providers/FlipbookMaker.md)
 - [Flourish](providers/Flourish.md)
 - [FlowHubOrg](providers/FlowHubOrg.md)
 - [Fomr](providers/Fomr.md)

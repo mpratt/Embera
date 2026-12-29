@@ -118,6 +118,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Fitapp',
             'FITE',
             'Flickr',
+            'FlipbookMaker',
             'Flourish',
             'FlowHubOrg',
             'Fomr',
