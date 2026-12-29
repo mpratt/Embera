@@ -109,6 +109,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [FrameRate](providers/FrameRate.md)
 - [Frequencing](providers/Frequencing.md)
 - [Fritube](providers/Fritube.md)
+- [FullScreenCountdown](providers/FullScreenCountdown.md)
 - [Genially](providers/Genially.md)
 - [GenToon](providers/GenToon.md)
 - [GeographUk](providers/GeographUk.md)

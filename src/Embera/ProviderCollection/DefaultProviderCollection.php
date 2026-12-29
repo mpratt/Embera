@@ -129,6 +129,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'FrameRate',
             'Frequencing',
             'Fritube',
+            'FullScreenCountdown',
             'Genially',
             'GenToon',
             'GeographUk',
