@@ -22,7 +22,7 @@ use Embera\Url;
 class StreetArtCities extends ProviderAdapter implements ProviderInterface
 {
     /** inline {@inheritdoc} */
-    protected $endpoint = 'https://oembed.streetartcities.com/oembed';
+    protected $endpoint = 'https://streetartcities.com/oembed';
 
     /** inline {@inheritdoc} */
     protected static $hosts = [
