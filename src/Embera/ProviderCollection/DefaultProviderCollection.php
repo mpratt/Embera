@@ -62,6 +62,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Bunny',
             'CalGet',
             'Canva',
+            'Canvastera',
             'Carbon',
             'CarbonVoice',
             'Castle',

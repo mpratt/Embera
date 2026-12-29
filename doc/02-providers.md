@@ -42,6 +42,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Bunny](providers/Bunny.md)
 - [CalGet](providers/CalGet.md)
 - [Canva](providers/Canva.md)
+- [Canvastera](providers/Canvastera.md)
 - [Carbon](providers/Carbon.md)
 - [CarbonVoice](providers/CarbonVoice.md)
 - [Castle](providers/Castle.md)
