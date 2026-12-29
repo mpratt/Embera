@@ -246,6 +246,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Prezi',
             'Pulsify',
             'Puzzel',
+            'Pyzia',
             'QTpi',
             'Rcvis',
             'RecordSo',

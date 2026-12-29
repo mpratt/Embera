@@ -226,6 +226,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Prezi](providers/Prezi.md)
 - [Pulsify](providers/Pulsify.md)
 - [Puzzel](providers/Puzzel.md)
+- [Pyzia](providers/Pyzia.md)
 - [QTpi](providers/QTpi.md)
 - [Rcvis](providers/Rcvis.md)
 - [RecordSo](providers/RecordSo.md)
