@@ -205,6 +205,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Puzzel](providers/Puzzel.md)
 - [QTpi](providers/QTpi.md)
 - [Rcvis](providers/Rcvis.md)
+- [RecordSo](providers/RecordSo.md)
 - [Reddit](providers/Reddit.md)
 - [RedlofMedien](providers/RedlofMedien.md)
 - [ReleaseWire](providers/ReleaseWire.md)

@@ -225,6 +225,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Puzzel',
             'QTpi',
             'Rcvis',
+            'RecordSo',
             'Reddit',
             'RedlofMedien',
             'ReleaseWire',
