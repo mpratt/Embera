@@ -261,6 +261,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'SproutVideo',
             'Spyke',
             'StandfordDigitalRepository',
+            'StrawPoll',
             'Streamable',
             'Streamio',
             'StreetArtCities',
