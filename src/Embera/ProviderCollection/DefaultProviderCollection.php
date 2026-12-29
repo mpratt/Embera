@@ -65,6 +65,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Canvastera',
             'Carbon',
             'CarbonVoice',
+            'Cassetta',
             'Castle',
             'Castmake',
             'Ceros',

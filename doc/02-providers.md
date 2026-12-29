@@ -45,6 +45,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Canvastera](providers/Canvastera.md)
 - [Carbon](providers/Carbon.md)
 - [CarbonVoice](providers/CarbonVoice.md)
+- [Cassetta](providers/Cassetta.md)
 - [Castle](providers/Castle.md)
 - [Castmake](providers/Castmake.md)
 - [Ceros](providers/Ceros.md)
