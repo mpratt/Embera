@@ -282,6 +282,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'SoundByte',
             'SoundCloud',
             'SpeakerDeck',
+            'SportScore',
             'Spotify',
             'Spotlightr',
             'Spreaker',

@@ -262,6 +262,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [SoundByte](providers/SoundByte.md)
 - [SoundCloud](providers/SoundCloud.md)
 - [SpeakerDeck](providers/SpeakerDeck.md)
+- [SportScore](providers/SportScore.md)
 - [Spotify](providers/Spotify.md)
 - [Spotlightr](providers/Spotlightr.md)
 - [Spreaker](providers/Spreaker.md)
