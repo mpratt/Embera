@@ -259,6 +259,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [SocialExplorer](providers/SocialExplorer.md)
 - [Songcards](providers/Songcards.md)
 - [SongLink](providers/SongLink.md)
+- [SoundByte](providers/SoundByte.md)
 - [SoundCloud](providers/SoundCloud.md)
 - [SpeakerDeck](providers/SpeakerDeck.md)
 - [Spotify](providers/Spotify.md)

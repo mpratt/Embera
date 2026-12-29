@@ -279,6 +279,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'SocialExplorer',
             'Songcards',
             'SongLink',
+            'SoundByte',
             'SoundCloud',
             'SpeakerDeck',
             'Spotify',
