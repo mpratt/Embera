@@ -36,6 +36,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Apester',
             'AppForceStudio',
             'ApplePodcasts',
+            'Artnap',
             'Assemblrworld',
             'AtlantisDataSolutions',
             'Audioboom',

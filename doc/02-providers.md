@@ -16,6 +16,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Apester](providers/Apester.md)
 - [AppForceStudio](providers/AppForceStudio.md)
 - [ApplePodcasts](providers/ApplePodcasts.md)
+- [Artnap](providers/Artnap.md)
 - [Assemblrworld](providers/Assemblrworld.md)
 - [AtlantisDataSolutions](providers/AtlantisDataSolutions.md)
 - [Audioboom](providers/Audioboom.md)
