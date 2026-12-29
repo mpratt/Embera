@@ -159,7 +159,6 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Kommodo',
             'Kurozora',
             'Kooapp',
-            'Knacki',
             'LandOfAssets',
             'Laude',
             'LeagueMakerApp',
