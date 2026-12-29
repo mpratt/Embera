@@ -162,6 +162,10 @@ abstract class ProviderCollectionAdapter implements ProviderCollectionInterface
         if ($data = parse_url($url)) {
             $data = array_merge(['host' => ''], $data); // Just in case we didnt find a host
             $host = preg_replace('~^(?:www|player)\.~i', '', strtolower($data['host']));
+            if (!preg_match('~^[a-z0-9._-]+$~D', $host)) {
+                return false;
+            }
+
             if (isset($this->providers[$host])) {
                 return $this->initializeProvider($this->providers[$host], $url);
             } else if (isset($this->providers['*.' . $host])) {

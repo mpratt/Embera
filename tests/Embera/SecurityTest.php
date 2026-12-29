@@ -67,6 +67,29 @@ final class SecurityTest extends TestCase
         $this->assertCount(1, $collection->findProviders(['https://staff.tumblr.com/post/123/title']));
     }
 
+    public function testHostsWithInvalidCharactersAreRejected()
+    {
+        $urls = [
+            'https://attacker.test\\.matterport.com/show?m=uFiBguoZ7dP',
+            'https://attacker.test\\.codesandbox.io/embed/musing-kare-4fblz',
+            'https://attacker.test\\.flourish.studio/visualisation/47988/',
+            'https://attacker.test\\.kirim.email/form/205c01c4-88d9-4036-a326-20d87a996513',
+            'https://attacker.test\\.ustudio.com/embed/DhExfAxGHFYz/U8X71S93cklU',
+            'https://attacker.test\\.zingsoft.com/demos/view/1PFW8TP3',
+            'https://attacker.test&sol;.matterport.com/show?m=uFiBguoZ7dP',
+            'https://attacker.test%2f.matterport.com/show?m=uFiBguoZ7dP',
+        ];
+
+        foreach ($urls as $url) {
+            $collection = new DefaultProviderCollection();
+            $this->assertEmpty($collection->findProviders([$url]), $url . ' should not match a provider');
+        }
+
+        $collection = new DefaultProviderCollection();
+        $this->assertCount(1, $collection->findProviders(['https://my.matterport.com/show?m=uFiBguoZ7dP']));
+        $this->assertCount(1, $collection->findProviders(['https://some_blog-name.tumblr.com/post/123/title']));
+    }
+
     public function testUrlsCannotInjectAttributesOnFakeResponses()
     {
         $http = new class implements HttpClientInterface {
