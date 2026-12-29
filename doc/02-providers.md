@@ -331,6 +331,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Wewtalk](providers/Wewtalk.md)
 - [Whyp](providers/Whyp.md)
 - [Wikitolica](providers/Wikitolica.md)
+- [Wimsta](providers/Wimsta.md)
 - [WolframCloud](providers/WolframCloud.md)
 - [Whimsical](providers/Whimsical.md)
 - [Wistia](providers/Wistia.md)

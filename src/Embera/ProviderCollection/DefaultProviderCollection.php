@@ -351,6 +351,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Wewtalk',
             'Whyp',
             'Wikitolica',
+            'Wimsta',
             'WolframCloud',
             'Whimsical',
             'Wistia',
