@@ -41,13 +41,16 @@ class MediaLab extends ProviderAdapter implements ProviderInterface
     /** inline {@inheritdoc} */
     public function validateUrl(Url $url)
     {
-        return (bool) (preg_match('~medialab\.(app|co)/share/(watch|social|embed)/([^/]+)~i', (string) $url));
+        return (bool) (preg_match('~^https?://[a-z0-9-]+\.medialab\.(app|co)/share/(watch|social|embed)/([^/]+)~i', (string) $url));
     }
 
     /** inline {@inheritdoc} */
     public function getEndpoint()
     {
-        preg_match('~https://([^\.]+)\.medialab\.([^/]+)~', $this->url, $m);
+        // The host of the endpoint comes from the url, keep this regex anchored and strict.
+        if (!preg_match('~^https?://([a-z0-9-]+)\.medialab\.(app|co)/~i', (string) $this->url, $m)) {
+            return '';
+        }
 
         $translate = [
             '{subdomain}' => $m['1'],

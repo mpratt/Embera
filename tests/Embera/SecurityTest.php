@@ -1,0 +1,68 @@
+<?php
+/**
+ * SecurityTest.php
+ *
+ * @package Embera
+ * @author Michael Pratt <yo@michael-pratt.com>
+ * @link   http://www.michael-pratt.com/
+ *
+ * For the full copyright and license information, please view the LICENSE
+ * file that was distributed with this source code.
+ */
+
+namespace Embera;
+
+use Embera\ProviderCollection\DefaultProviderCollection;
+use PHPUnit\Framework\TestCase;
+
+/**
+ * Regression tests: the host of an oembed request must always belong to the
+ * provider.
+ */
+final class SecurityTest extends TestCase
+{
+    /** Urls that tried to choose the host where the oembed request is sent */
+    public function testUntrustedUrlsCannotChooseTheEndpointHost()
+    {
+        $urls = [
+            'https://a.medialab.co.attacker.test/medialab.co/share/watch/b',
+            'https://a.medialab.app.attacker.test/medialab.app/share/watch/b',
+            'https://a.medialab.co.attacker.test/share/watch/b',
+            'https://a.pitchhub.com.attacker.test/player.pitchhub.com/x/public/player/y',
+            'https://x.didacte.com/a//localhost:8443/.didacte.com/a/course/1',
+            'https://x.didacte.com/a//2130706433:8443/.didacte.com/a/course/1',
+            'https://x.slateapp.com/a//localhost:8443/.slateapp.com/work/1',
+        ];
+
+        foreach ($urls as $url) {
+            $collection = new DefaultProviderCollection();
+            $this->assertEmpty($collection->findProviders([$url]), $url . ' should not match a provider');
+        }
+    }
+
+    public function testDynamicEndpointsStillWork()
+    {
+        $urls = [
+            'https://a.medialab.co/share/watch/b' => 'https://a.medialab.co/api/oembed/?format=json',
+            'https://a.medialab.app/share/social/b' => 'https://a.medialab.app/api/oembed/?format=json',
+            'https://player.pitchhub.com/en/public/player/y' => 'https://player.pitchhub.com/en/public/oembed?format=json',
+            'https://player-dev.pitchhub.com/en/public/player/y' => 'https://player-dev.pitchhub.com/en/public/oembed?format=json',
+            'https://x.didacte.com/a/course/1' => 'https://x.didacte.com/cards/oembed?format=json',
+            'https://x.slateapp.com/work/1' => 'https://x.slateapp.com/api/v2/oembed?format=json',
+        ];
+
+        foreach ($urls as $url => $endpoint) {
+            $collection = new DefaultProviderCollection();
+            $providers = $collection->findProviders([$url]);
+            $this->assertCount(1, $providers, $url);
+            $this->assertEquals($endpoint, current($providers)->getEndpoint());
+        }
+    }
+
+    public function testWildcardHostsMatchTheWholeHost()
+    {
+        $collection = new DefaultProviderCollection();
+        $this->assertEmpty($collection->findProviders(['https://staff.tumblr.com.attacker.test/tumblr.com/post/123/title']));
+        $this->assertCount(1, $collection->findProviders(['https://staff.tumblr.com/post/123/title']));
+    }
+}

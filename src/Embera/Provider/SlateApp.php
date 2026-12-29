@@ -41,13 +41,13 @@ class SlateApp extends ProviderAdapter implements ProviderInterface
     /** inline {@inheritdoc} */
     public function validateUrl(Url $url)
     {
-        return (bool) (preg_match('~slateapp\.com/work/([^/]+)~i', (string) $url));
+        return (bool) (preg_match('~^https?://[a-z0-9-]+\.slateapp\.com/work/([^/]+)~i', (string) $url));
     }
 
     /** inline {@inheritdoc} */
     public function getEndpoint()
     {
-        if (preg_match('~//([^.]+)\.slateapp\.com/work~i', (string) $this->url, $m)) {
+        if (preg_match('~^https?://([a-z0-9-]+)\.slateapp\.com/work~i', (string) $this->url, $m)) {
             $this->endpoint = str_replace('{username}', $m['1'], $this->endpoint);
         }
 

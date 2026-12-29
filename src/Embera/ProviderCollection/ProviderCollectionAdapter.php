@@ -170,7 +170,8 @@ abstract class ProviderCollectionAdapter implements ProviderCollectionInterface
 
             foreach ($this->wildCardHosts as $value) {
                 $regex = strtr(preg_quote($value, '~'), ['\*' => '(?:.*)']);
-                if (preg_match('~' . $regex . '~i', $host)) {
+                // Anchored on both ends, otherwise provider.com.evil.tld matches *.provider.com
+                if (preg_match('~^' . $regex . '$~iD', $host)) {
                     $this->providers[$host] = $this->providers[$value];
                     return $this->initializeProvider($this->providers[$value], $url);
                 }

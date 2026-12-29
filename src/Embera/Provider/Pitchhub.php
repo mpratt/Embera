@@ -44,12 +44,16 @@ class Pitchhub extends ProviderAdapter implements ProviderInterface
     /** inline {@inheritdoc} */
     public function validateUrl(Url $url)
     {
-        return (bool) (preg_match('~(player|player\-dev|player\-staging)\.pitchhub\.com/([^/]+)/public/player/([^/]+)~i', (string) $url));
+        return (bool) (preg_match('~^https?://(player|player\-dev|player\-staging)\.pitchhub\.com/([^/]+)/public/player/([^/]+)~i', (string) $url));
     }
 
     public function getEndpoint()
     {
-        preg_match('~https://(.+)\.pitchhub\.com~i', (string) $this->url, $matches);
+        // The host of the endpoint comes from the url, keep this regex anchored and strict.
+        if (!preg_match('~^https?://(player|player\-dev|player\-staging)\.pitchhub\.com/~i', (string) $this->url, $matches)) {
+            return '';
+        }
+
         return str_replace('{subdomain}', $matches['1'], $this->endpoint);
     }
 
