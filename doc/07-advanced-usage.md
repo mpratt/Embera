@@ -105,3 +105,42 @@ $config = [
 
 $embera = new Embera($config);
 ```
+
+## Verifying HTTPS certificates
+
+By default, Embera doesnt verify the https certificates of the providers when it uses curl. This keeps
+the library working on servers with missing or outdated CA certificates, but it also means that someone
+able to intercept the traffic of your server could replace the html that ends up on your site.
+
+**We strongly suggest enabling the `verify_ssl` option if your server supports it:**
+
+```php
+$config = [
+    'verify_ssl' => true
+];
+
+$embera = new Embera($config);
+```
+
+To find out if your server supports it, enable the option and embed a url from a well known provider:
+
+```php
+$embera = new Embera([
+    'verify_ssl' => true,
+    'fake_responses' => Embera::DISABLE_FAKE_RESPONSES
+]);
+
+print_r($embera->getUrlData('https://www.youtube.com/watch?v=J---aiyznGQ'));
+print_r($embera->getErrors());
+```
+
+If you get data and no errors, your server supports it. An error that starts with `0: Invalid response`
+means that the connection failed. If it only happens with `verify_ssl` enabled, update the CA certificates
+of your server (usually the `ca-certificates` package) or point the `curl.cainfo` directive of your `php.ini` to an
+updated [CA bundle](https://curl.se/docs/caextract.html).
+
+Things to keep in mind:
+
+- Providers with expired or invalid certificates stop working when the option is enabled.
+- The option only applies to curl. PHP already verifies certificates by default when `file_get_contents` is used.
+- Values for `CURLOPT_SSL_VERIFYPEER` and `CURLOPT_SSL_VERIFYHOST` inside `curl_params` take precedence over this option.

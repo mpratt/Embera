@@ -40,6 +40,7 @@ class HttpClient implements HttpClientInterface
             'use_curl' => true,
             'user_agent' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36',
             'referer' => '',
+            'verify_ssl' => false,
             'curl_params' => [],
             'file_get_contents_params' => []
         ], $config);
@@ -75,8 +76,8 @@ class HttpClient implements HttpClientInterface
             CURLOPT_USERAGENT => $this->config['user_agent'],
             CURLOPT_ENCODING => '',
             CURLOPT_FOLLOWLOCATION => true,
-            CURLOPT_SSL_VERIFYHOST => 2,
-            CURLOPT_SSL_VERIFYPEER => true,
+            CURLOPT_SSL_VERIFYHOST => $this->config['verify_ssl'] ? 2 : 0,
+            CURLOPT_SSL_VERIFYPEER => (bool) $this->config['verify_ssl'],
             CURLINFO_HEADER_OUT => true,
         );
 

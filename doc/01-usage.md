@@ -34,10 +34,14 @@ You can pass an array with the following keys into the `Embera` object:
 | ignore_tags        | Array with tags that should be ignored when detecting urls from a text. So that for example Embera doesnt replace urls inside an `iframe` or `img` tag.                     |
 | responsive         | true/false - Wether we modify the html response in order to get responsive html. - More Information in the [responsive data documentation](05-responsive-embeds.md). (BETA) |
 | lazy_loading       | true/false - Adds the native `loading="lazy"` attribute to iframes and images, so browsers load them when they are about to be visible. Disabled by default.                |
+| verify_ssl         | true/false - Verifies the https certificates of the providers. Disabled by default, but **strongly recommended**. More Information in [verifying certificates](07-advanced-usage.md#verifying-https-certificates). |
 | maxwidth / width   | Set the maximun width of the embeded resource                                                                                                                               |
 | maxheight / height | Set the maximun height of the embeded resource                                                                                                                              |
 
 You can pass custom parameters to some providers, by prefixig them with their provider name. Look at the [07-advanced-usage.md](07-advanced-usage.md) guide for more information.
+
+> **Security:** We strongly suggest setting `verify_ssl` to `true` if your server supports it.
+> Read [verifying https certificates](07-advanced-usage.md#verifying-https-certificates) for more information.
 
 ### Examples
 

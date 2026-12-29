@@ -11,6 +11,7 @@
  */
 namespace Embera\Http;
 
+use Embera\Embera;
 use Exception;
 use PHPUnit\Framework\TestCase;
 
@@ -97,34 +98,55 @@ final class HttpClientCertificateTest extends TestCase
         }
     }
 
-    protected function fetch(string $host, array $curlParams = []): string
+    protected function fetch(string $host, array $config = [], array $curlParams = []): string
     {
-        $http = new HttpClient(['curl_params' => $curlParams + [CURLOPT_TIMEOUT => 10, CURLOPT_PROXY => '']]);
+        $http = new HttpClient($config + [
+            'curl_params' => $curlParams + [CURLOPT_TIMEOUT => 10, CURLOPT_PROXY => ''],
+        ]);
+
         return $http->fetch('https://' . $host . ':' . $this->port . '/');
     }
 
-    public function testRejectsUntrustedCertificates(): void
+    public function testCertificatesAreNotVerifiedByDefault(): void
+    {
+        $this->assertEquals('ok', $this->fetch('localhost'));
+        $this->assertEquals('ok', $this->fetch('127.0.0.1'));
+    }
+
+    public function testVerifySslRejectsUntrustedCertificates(): void
     {
         $this->expectException(Exception::class);
-        $this->fetch('localhost');
+        $this->fetch('localhost', ['verify_ssl' => true]);
     }
 
-    public function testRejectsTrustedCertificatesFromAnotherHost(): void
+    public function testVerifySslRejectsTrustedCertificatesFromAnotherHost(): void
     {
         $this->expectException(Exception::class);
-        $this->fetch('127.0.0.1', [CURLOPT_CAINFO => $this->certificate]);
+        $this->fetch('127.0.0.1', ['verify_ssl' => true], [CURLOPT_CAINFO => $this->certificate]);
     }
 
-    public function testAcceptsTrustedCertificates(): void
+    public function testVerifySslAcceptsTrustedCertificates(): void
     {
-        $this->assertEquals('ok', $this->fetch('localhost', [CURLOPT_CAINFO => $this->certificate]));
+        $this->assertEquals('ok', $this->fetch('localhost', ['verify_ssl' => true], [CURLOPT_CAINFO => $this->certificate]));
     }
 
-    public function testVerificationCanBeDisabledWithCurlParams(): void
+    public function testCurlParamsOverrideVerifySsl(): void
     {
-        $this->assertEquals('ok', $this->fetch('localhost', [
+        $this->assertEquals('ok', $this->fetch('localhost', ['verify_ssl' => true], [
             CURLOPT_SSL_VERIFYHOST => 0,
             CURLOPT_SSL_VERIFYPEER => false,
         ]));
+    }
+
+    public function testEmberaPassesVerifySslToTheHttpClient(): void
+    {
+        $http = new HttpClient();
+        new Embera([
+            'verify_ssl' => true,
+            'curl_params' => [CURLOPT_TIMEOUT => 10, CURLOPT_PROXY => ''],
+        ], null, $http);
+
+        $this->expectException(Exception::class);
+        $http->fetch('https://localhost:' . $this->port . '/');
     }
 }

@@ -76,6 +76,7 @@ class Embera
             'maxheight' => 0,
             'maxwidth' => 0,
             'referer' => '',
+            'verify_ssl' => false,
             'curl_params' => [],
             'file_get_contents_params' => [],
         ], $config);
