@@ -282,6 +282,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [TechPostCast](providers/TechPostCast.md)
 - [Ted](providers/Ted.md)
 - [Tella](providers/Tella.md)
+- [TheMapsDaily](providers/TheMapsDaily.md)
 - [Tegula](providers/Tegula.md)
 - [TheNewYorkTimes](providers/TheNewYorkTimes.md)
 - [ThePrototype](providers/ThePrototype.md)

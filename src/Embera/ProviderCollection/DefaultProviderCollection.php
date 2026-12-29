@@ -302,6 +302,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'TechPostCast',
             'Ted',
             'Tella',
+            'TheMapsDaily',
             'Tegula',
             'TheNewYorkTimes',
             'ThePrototype',
