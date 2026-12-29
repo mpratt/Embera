@@ -33,6 +33,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [BlueskySocial](providers/BlueskySocial.md)
 - [BondByIsin](providers/BondByIsin.md)
 - [Bookingmood](providers/Bookingmood.md)
+- [Bornetube](providers/Bornetube.md)
 - [BoxOfficeBuz](providers/BoxOfficeBuz.md)
 - [Brightcove](providers/Brightcove.md)
 - [BudgetPixel](providers/BudgetPixel.md)
