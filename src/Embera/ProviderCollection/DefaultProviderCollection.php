@@ -153,7 +153,6 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'ItemisCreate',
             'Jawafdehi',
             'Juntos',
-            'KakaoTV',
             'KeystonePractice',
             'Kickstarter',
             'KirimEmail',

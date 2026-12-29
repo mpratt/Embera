@@ -16,6 +16,7 @@ All classes live in the `Embera\Provider` namespace.
 | Provider | Removed on | Reason |
 |----------|------------|--------|
 | BeamsFm | 2026-12-29 | Host is unreachable |
+| KakaoTV | 2026-12-29 | Service has ended |
 
 ## 2.0.43
 

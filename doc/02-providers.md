@@ -133,7 +133,6 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [ItemisCreate](providers/ItemisCreate.md)
 - [Jawafdehi](providers/Jawafdehi.md)
 - [Juntos](providers/Juntos.md)
-- [KakaoTV](providers/KakaoTV.md)
 - [KeystonePractice](providers/KeystonePractice.md)
 - [Kickstarter](providers/Kickstarter.md)
 - [KirimEmail](providers/KirimEmail.md)
