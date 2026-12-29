@@ -37,7 +37,7 @@ class IHeartRadio extends ProviderAdapter implements ProviderInterface
     /** inline {@inheritdoc} */
     public function validateUrl(Url $url)
     {
-        return (bool) (preg_match('~iheart\.com/podcast/([^/]+)~i', (string) $url));
+        return (bool) (preg_match('~iheart\.com/(podcast|live|artist|playlist|favorites)/([^/]+)~i', (string) $url));
     }
 
     /** inline {@inheritdoc} */
