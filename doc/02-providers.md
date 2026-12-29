@@ -269,6 +269,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [SproutVideo](providers/SproutVideo.md)
 - [Spyke](providers/Spyke.md)
 - [StandfordDigitalRepository](providers/StandfordDigitalRepository.md)
+- [Stillhaven](providers/Stillhaven.md)
 - [StrawPoll](providers/StrawPoll.md)
 - [Streamable](providers/Streamable.md)
 - [Streamio](providers/Streamio.md)
