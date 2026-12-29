@@ -21,11 +21,15 @@ final class TumblrTest extends ProviderTester
 {
     protected $tasks = [
         'valid_urls' => [
-            'https://staff.tumblr.com/post/700393367829397504/tumblr-tuesday-art-art-art'
+            'https://staff.tumblr.com/post/700393367829397504/tumblr-tuesday-art-art-art',
+            'https://www.tumblr.com/staff/619193383820410880/have-a-post-youre-particularly-proud-of',
+            'https://www.tumblr.com/staff/619193383820410880',
         ],
         'invalid_urls' => [
             'https://staff.tumblr.com/619193383820410880/have-a-post-youre-particularly-proud-of',
             'https://staff.tumblr.com/',
+            'https://www.tumblr.com/settings/account',
+            'https://www.tumblr.com/staff',
         ],
     ];
 
