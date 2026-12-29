@@ -271,6 +271,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Sketchfab',
             'Skhema',
             'SlateApp',
+            'Slidesfly',
             'Slideshare',
             'Smugmug',
             'SocialExplorer',

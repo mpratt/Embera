@@ -251,6 +251,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Sketchfab](providers/Sketchfab.md)
 - [Skhema](providers/Skhema.md)
 - [SlateApp](providers/SlateApp.md)
+- [Slidesfly](providers/Slidesfly.md)
 - [Slideshare](providers/Slideshare.md)
 - [Smugmug](providers/Smugmug.md)
 - [SocialExplorer](providers/SocialExplorer.md)
