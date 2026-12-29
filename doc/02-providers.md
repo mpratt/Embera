@@ -197,6 +197,7 @@ I try to support all the providers listed on [oembed.com](https://oembed.com).
 - [Netforge](providers/Netforge.md)
 - [Nfb](providers/Nfb.md)
 - [NorthwestFalls](providers/NorthwestFalls.md)
+- [NoticiasCapitalTorreon](providers/NoticiasCapitalTorreon.md)
 - [Odysee](providers/Odysee.md)
 - [OmnyStudio](providers/OmnyStudio.md)
 - [OraTV](providers/OraTV.md)

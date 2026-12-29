@@ -217,6 +217,7 @@ class DefaultProviderCollection extends ProviderCollectionAdapter
             'Netforge',
             'Nfb',
             'NorthwestFalls',
+            'NoticiasCapitalTorreon',
             'Odysee',
             'OmnyStudio',
             'OraTV',
